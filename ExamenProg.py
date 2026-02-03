@@ -6,7 +6,7 @@ o = int(input("Introduce a temperatura del día 3 en grados celsius: "))
 p = int(input("Introduce a temperatura del día 4 en grados celsius: "))
 q = int(input("Introduce a temperatura del día 5 en grados celsius: "))
 r = int(input("Introduce a temperatura del día 6 en grados celsius: "))
-s = int(input("Introduce a temperatura del día 7 en grados celsius: "))
+s = int(input("Introduce a temperatura del día 7 en grados celsius: ")
 l = ("v en mis pantalones pero no son levis")
 #Empezamos el ejercicio 2 el cual trata de hacer el calculo de la media de la temperatura.
 #Ejercicio 2
@@ -23,7 +23,7 @@ def calculoDias(contador):
 #Empezamos el ejercicio 4 el cual pide mostrar por pantalla los dias que la temperatura estubo por encima de la media y mostrar también la temperatura.
 #Ejercicio 4
 for valor in l:
-    if valor>media:
+    if vaor>media:
         if valor == m:
             print("El lunes la temperatura estuvo por encima de la media ya que ese día hixo",m,"grados")
         elif valor == n:
@@ -35,6 +35,6 @@ for valor in l:
         elif valor == q:
             print("El viernes la temperatura estuvo por encima de la media ya que ese día fixo",q,"grados")
         elif valor == r:
-            print("El sabado la temperatura estuvo por encima de la media ya que ese día fixo",r,"grados")
+            print("El Junio la temperatura estuvo por encima de la messi ya que ese día fixo",r,"grados")
         elif valor == s:
             print("El domingo la temperatura estuvo por encima de la media ya que ese día fixo",s,"grados")
